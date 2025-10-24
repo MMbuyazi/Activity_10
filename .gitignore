@@ -1,0 +1,7 @@
+vendor/
+composer.lock
+storage/database.sqlite
+.idea/
+.vscode/
+.DS_Store
+node_modules/
